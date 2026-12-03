@@ -45,7 +45,7 @@
     "eslint-plugin-simple-import-sort": "^10.0.0",
     "husky": "^8.0.3",
     "lint-staged": "^13.2.2",
-    "nuxt": "^3.5.0",
+    "nuxt": "^4.6.4",
     "vitest": "^0.31.0"
   }
 }
